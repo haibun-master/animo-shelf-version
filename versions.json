@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "",
-    "downloadUrl": "",
-    "sha256": ""
+    "version": "2.0.2",
+    "downloadUrl": "https://github.com/haibun-master/animo-shelf-version/releases/download/v2.0.2/Animo-Shelf-Android-2.0.2.apk",
+    "sha256": "d1da12102d1aac05acd4e2616d8b695d6095d5f78d76cc98f40e90c73ecc9232"
   },
   "windows": {
-    "version": "",
-    "downloadUrl": "",
-    "sha256": ""
+    "version": "2.0.2",
+    "downloadUrl": "https://github.com/haibun-master/animo-shelf-version/releases/download/v2.0.2/Animo-Shelf-Windows-2.0.2-x64-Setup.exe",
+    "sha256": "3ea69a5765409a16e0708a7f15801a6dac6e8e72d3b8c83e7605486e2a95f73e"
   }
 }
